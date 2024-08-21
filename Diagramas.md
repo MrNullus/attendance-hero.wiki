@@ -9,7 +9,7 @@ Aqui estarão os diagramas.
    Ver diagrama 🖼️ 
   </summary>
   
-  ![Fluxograma.drawio.svg](https://github.com/MrNullus/attendance-hero/blob/302353c8d46b3e8e98aa797ef1b661407e565cdc/docs/diagramas/fluxograma/Fluxograma.drawio.svg)
+  ![Fluxograma.drawio.svg](https://github.com/MrNullus/attendance-hero/blob/302353c8d46b3e8e98aa797ef1b661407e565cdc/main/diagramas/fluxograma/Fluxograma.drawio.svg)
 
 </details>
 
@@ -20,6 +20,6 @@ Aqui estarão os diagramas.
    Ver diagrama 🖼️ 
   </summary>
   
-  ![DiagramaDeClasse.drawio.svg](https://github.com/MrNullus/attendance-hero/blob/302353c8d46b3e8e98aa797ef1b661407e565cdc/docs/diagramas/fluxograma/DiagramaDeClasse.drawio.svg)
+  ![DiagramaDeClasse.drawio.svg](https://github.com/MrNullus/attendance-hero/blob/302353c8d46b3e8e98aa797ef1b661407e565cdc/main/diagramas/fluxograma/DiagramaDeClasse.drawio.svg)
 
 </details>
