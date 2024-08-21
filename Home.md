@@ -46,3 +46,48 @@ Com o AttendanceHero, você pode:
 > Não fique mais no escuro sobre sua assiduidade! 🌞 
 
 O AttendanceHero está aqui para dar a você o controle e a tranquilidade que você precisa para se destacar durante sua jornada acadêmica.
+
+
+<br>
+
+---
+
+<br>
+
+
+## Como Usar
+
+1. Acesse o webapp AttendanceHero em [www.attendancehero.com](https://www.attendancehero.com).
+2. Crie uma conta utilizando seu e-mail e informações de estudante.
+3. Configure as regras de presença conforme os requisitos da sua instituição de ensino.
+4. Registre sua presença em cada aula com um clique.
+5. Acompanhe seu histórico de frequência e receba alerta sobre possíveis problemas.
+6. Exporte seus dados de presença sempre que necessário.
+
+<br>
+
+---
+
+<br>
+
+## 🤔 Por que escolher o AttendanceHero?
+
+- 💼 **Praticidade**: O AttendanceHero torna o gerenciamento da presença uma tarefa simples e rápida, evitando o estresse de acompanhar manualmente.
+
+- 🎯 **Precisão**: Cálculos automatizados garantem que sua frequência seja registrada com exatidão, evitando, erros.
+
+- 📁 **Organização**: Ter todos os registros de presença em um único lugar ajuda a manter sua vida acadêmica organizada.
+
+- 🔑 **Controle**: O webapp coloca o controle da sua frequência em suas próprias mãos, permitindo que você se mantenha no topo das suas obrigações.
+
+<br>
+
+---
+
+<br>
+
+## Entre em Contato
+
+Se você tiver dúvidas, sugestões ou feedback sobre o AttendanceHero, entre em contato conosco:
+- [email]()
+- [discord]()
