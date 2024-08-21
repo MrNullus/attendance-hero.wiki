@@ -10,4 +10,4 @@
 
   - [Requisitos Não Funcionais](https://github.com/MrNullus/attendance-hero/wiki/Requisitos-Não-Funcionais) 🧭
 
-- [Diagramas](https://github.com/MrNullus/attendance-hero.wiki.git/Diagramas) 🎨 
+- [Diagramas](https://github.com/MrNullus/attendance-hero/wiki/Diagramas) 🎨 
