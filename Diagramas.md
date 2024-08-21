@@ -9,6 +9,6 @@ Aqui estarão os diagramas.
    Ver diagrama 🖼️ 
   </summary>
   
-![Fluxograma drawio](https://github.com/user-attachments/assets/313837db-d288-4712-b194-f94157a89922)
+  ![Fluxograma.drawio.svg](../diagramas/fluxograma/Fluxograma.drawio.svg)
 
 </details>
