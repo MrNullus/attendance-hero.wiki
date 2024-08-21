@@ -10,8 +10,12 @@ Agora é hora de registrar as **faltas**: basta adicionar a **data**, o **motivo
 
 Você também pode **editar**, **atualizar** e **excluir** as faltas registradas conforme necessário, mantendo tudo organizado.
 
+<br>
+
 ---
 
-##### Penalizações 🚨
+<br>
+
+#### Penalizações 🚨
 
 As **penalizações** são consequências que ocorrem quando sua porcentagem de presença chega a certos níveis, definidos em **valores percentuais**.
