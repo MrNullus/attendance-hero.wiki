@@ -5,3 +5,4 @@
 - [Funcionamento](https://github.com/MrNullus/attendance-hero/wiki/Funcionamento) 🔧
 - [Requisitos Funcionais](https://github.com/MrNullus/attendance-hero/wiki/Requisitos-Funcionais) 📋
 - [Requisitos Não Funcionais](https://github.com/MrNullus/attendance-hero/wiki/Requisitos-Não-Funcionais) 🧭
+- update
