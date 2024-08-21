@@ -70,7 +70,7 @@ O AttendanceHero está aqui para dar a você o controle e a tranquilidade que vo
 
 <br>
 
-## 🤔 Por que escolher o AttendanceHero?
+## Por que escolher o AttendanceHero?
 
 - 💼 **Praticidade**: O AttendanceHero torna o gerenciamento da presença uma tarefa simples e rápida, evitando o estresse de acompanhar manualmente.
 
