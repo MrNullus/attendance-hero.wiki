@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/user-attachments/assets/0f99d582-f49a-45ec-9cbe-39bd7144fa04" width="500px" />
+<img src="https://github.com/MrNullus/attendance-hero/blob/main/public/icon.primary.svg" width="500px" />
 </p>
 
 ```       _   _                 _                      _    _                
