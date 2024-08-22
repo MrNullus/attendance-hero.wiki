@@ -11,3 +11,6 @@
   - [Requisitos Não Funcionais](https://github.com/MrNullus/attendance-hero/wiki/Requisitos-Não-Funcionais) 🧭
 
 - [Diagramas](https://github.com/MrNullus/attendance-hero/wiki/Diagramas) 🎨 
+
+- [Modelagem de Dados](https://github.com/MrNullus/attendance-hero/wiki/Modelage-De-Dados)
+
