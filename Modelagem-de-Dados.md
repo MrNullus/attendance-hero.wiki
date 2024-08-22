@@ -11,7 +11,7 @@
 
 ## Modelo Lógico
 <details>
-  <summary>
+  <summary>-
    Ver modelo 🖼️ 
   </summary>
   
@@ -24,5 +24,5 @@
    Ver modelo 🖼️ 
   </summary>
   
-  ![ModeloLogico.png](https://github.com/MrNullus/attendance-hero/blob/main/docs/diagramas/modelo-logico/ModeloLogico.png)
+  ![ModeloLogico.png](https://github.com/MrNullus/attendance-hero/blob/main/docs/diagramas/modelo-fisico/main.sql)
 </details>
