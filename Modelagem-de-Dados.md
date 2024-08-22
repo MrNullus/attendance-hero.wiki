@@ -17,3 +17,12 @@
   
   ![ModeloLogico.png](https://github.com/MrNullus/attendance-hero/blob/main/docs/diagramas/modelo-logico/ModeloLogico.png)
 </details>
+
+## Modelo Fisico
+<details>
+  <summary>
+   Ver modelo 🖼️ 
+  </summary>
+  
+  ![ModeloLogico.png](https://github.com/MrNullus/attendance-hero/blob/main/docs/diagramas/modelo-logico/ModeloLogico.png)
+</details>
