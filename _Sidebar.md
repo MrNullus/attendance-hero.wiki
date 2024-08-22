@@ -12,5 +12,5 @@
 
 - [Diagramas](https://github.com/MrNullus/attendance-hero/wiki/Diagramas) 🎨 
 
-- [Modelagem de Dados](https://github.com/MrNullus/attendance-hero/wiki/Modelage-De-Dados)
+- [Modelagem de Dados](https://github.com/MrNullus/attendance-hero/wiki/Modelagem-de-Dados)
 
