@@ -23,11 +23,3 @@ Aqui estarão os diagramas.
   ![DiagramaDeClasse.drawio.svg](https://github.com/MrNullus/attendance-hero/blob/main/docs/diagramas/classes/DiagramaDeClasse.webp)
 </details>
 
-## Entidade Relacionamento
-<details>
-  <summary>
-   Ver diagrama 🖼️ 
-  </summary>
-  
-  ![EntidadeRelacionamento.webp](https://github.com/MrNullus/attendance-hero/blob/main/docs/diagramas/entidade-relacionamento/EntidadeRelacionamento.webp)
-</details>
