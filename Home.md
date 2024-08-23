@@ -14,7 +14,7 @@
 AttendanceHero é um webapp que permite aos estudantes gerenciar e acompanhar sua presença em sala de aula. Com recursos voltados ao 
 estudante e uma interface intuitiva, o AttendanceHero ajuda os alunos a se manterem organizados e no controle de sua frequência acadêmica.
 
-> 😎 Focado exatamente para você que ainda não a menor ideia da sua presença!
+> 😎 Focado exatamente para você que ainda não tem a menor ideia da sua presença!
 
 <br>
 
