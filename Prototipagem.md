@@ -12,3 +12,29 @@ $color-yellow: rgba(224, 159, 18, 1);
 $color-purple: rgba(152, 72, 237, 1);
 ```
 
+## Fonts
+```scss
+// Caminhos das fontes locais
+$font-path: '../fonts/';
+
+// Definindo as fontes locais
+@font-face {
+  font-family: 'Lexend';
+  src: url('#{$font-path}Lexend-Regular.woff2') format('woff2'),
+       url('#{$font-path}Lexend-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Comfortaa';
+  src: url('#{$font-path}Comfortaa-Regular.woff2') format('woff2'),
+       url('#{$font-path}Comfortaa-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+// Definindo as variáveis para as fontes
+$font-title: 'Lexend', sans-serif;
+$font-body: 'Comfortaa', cursive;
+```
