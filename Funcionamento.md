@@ -1,4 +1,9 @@
 ## Funcionamento 🤖
+<!-- TOC -->
+  * [Funcionamento 🤖](#funcionamento-)
+      * [Penalizações 🚨](#penalizações-)
+<!-- TOC -->
+
 
 Para começar, o usuário precisa se cadastrar no AttendanceHero com seu **e-mail**, **senha**, **nome de usuário** e **foto de perfil**. Caso já tenha uma conta, basta fazer login com seu e-mail e senha.
 

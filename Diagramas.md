@@ -1,6 +1,11 @@
 # Diagramas
 
 Aqui estarão os diagramas.
+<!-- TOC -->
+* [Diagramas](#diagramas)
+  * [Fluxograma](#fluxograma)
+  * [Classes](#classes)
+<!-- TOC -->
 
 
 ## Fluxograma

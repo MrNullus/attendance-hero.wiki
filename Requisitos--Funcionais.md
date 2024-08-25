@@ -1,6 +1,19 @@
 
 # Requisitos Funcionais 🔍
 
+<!-- TOC -->
+* [Requisitos Funcionais 🔍](#requisitos-funcionais-)
+  * [Tabela com todos](#tabela-com-todos)
+  * [Tabelas especificas](#tabelas-especificas)
+    * [Requisitos Funcionais - Usuário](#requisitos-funcionais---usuário)
+    * [Requisitos Funcionais - Instituição](#requisitos-funcionais---instituição)
+    * [Requisitos Funcionais - Matéria](#requisitos-funcionais---matéria)
+    * [Requisitos Funcionais - Penalização](#requisitos-funcionais---penalização)
+    * [Requisitos Funcionais - Falta](#requisitos-funcionais---falta)
+<!-- TOC -->
+
+---
+
 ## Tabela com todos
 Uma tabela com os requisitos funcionais com base na análise de requisitos:
 

@@ -19,6 +19,15 @@ estudante e uma interface intuitiva, o AttendanceHero ajuda os alunos a se mante
 <br>
 
 ---
+Table Contents
+<!-- TOC -->
+  * [O Porquê do AttendanceHero 🤔](#o-porquê-do-attendancehero-)
+  * [Como Usar](#como-usar)
+  * [Por que escolher o AttendanceHero?](#por-que-escolher-o-attendancehero)
+  * [Entre em Contato](#entre-em-contato)
+<!-- TOC -->
+
+---
 
 <br>
 
