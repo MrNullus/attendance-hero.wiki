@@ -38,3 +38,6 @@ $font-path: '../fonts/';
 $font-title: 'Lexend', sans-serif;
 $font-body: 'Comfortaa', cursive;
 ```
+
+## Elementos Visuais
+Estão em `public`
